@@ -1,1 +1,7 @@
 # android-apps
+
+APK-urile aplicațiilor mele Android. Fiecare aplicație are folderul ei, cu ultima versiune și `latest.json`, din care aplicația află de actualizări. Codul sursă nu e aici.
+
+| Aplicație | Descarcă |
+| --- | --- |
+| Hybrid OBD Scanner 0.3.0 | [HybridOBDScanner-v0.3.0.apk](https://github.com/eldude2011-arch/android-apps/raw/main/hybrid-obd-scanner/HybridOBDScanner-v0.3.0.apk) |
