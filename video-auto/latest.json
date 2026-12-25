@@ -1,7 +1,7 @@
 {
- "versionCode": 3,
- "version": "1.2",
- "notes": "Buton de actualizare în aplicație.",
- "apk": "Video-Auto-1.2.apk",
- "sha256": "3f6826d3c64cde55b10954aeee87b874a43fe0d32edd8a70e6ffeaa4c39e172d"
+ "versionCode": 4,
+ "version": "1.2.1",
+ "notes": "Versiune de probă pentru butonul de actualizare.",
+ "apk": "Video-Auto-1.2.1.apk",
+ "sha256": "98981817ac87c0c595a91734c3c7382457c6a75967b7d8a67d9ee020c8f1b1dc"
 }
