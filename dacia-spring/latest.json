@@ -1,0 +1,7 @@
+{
+ "versionCode": 1,
+ "version": "0.1",
+ "notes": "Prima versiune: conectare, starea mașinii și lista cu ce răspunde serverul. Doar citire.",
+ "apk": "SpringMeu-v0.1.apk",
+ "sha256": "ea99c1b6374769494bc161bda4a97d376db8fc2212a51084ac422c493197fda6"
+}
