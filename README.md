@@ -12,3 +12,4 @@ APK-urile aplicațiilor mele Android. Fiecare aplicație are folderul ei, cu ult
 | Video Auto 1.2.1 | [Video-Auto-1.2.1.apk](https://github.com/eldude2011-arch/android-apps/raw/main/video-auto/Video-Auto-1.2.1.apk) |
 | APK Extractor 1.1.1 | [ApkExtractor-v1.1.1.apk](https://github.com/eldude2011-arch/android-apps/raw/main/apk-extractor/ApkExtractor-v1.1.1.apk) |
 | ESP32 Loader 0.3 | [ESP32-Loader-v0.3.apk](https://github.com/eldude2011-arch/android-apps/raw/main/esp32-loader/ESP32-Loader-v0.3.apk) |
+| Key Scanner 1.33 | [KeyScanner-v1.33.apk](https://github.com/eldude2011-arch/android-apps/raw/main/key-scanner/KeyScanner-v1.33.apk) |

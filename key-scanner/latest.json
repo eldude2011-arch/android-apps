@@ -1,0 +1,7 @@
+{
+ "versionCode": 35,
+ "version": "1.33",
+ "notes": "Updates now come from a new place. “Update the dongle” now has firmware 1.8, for both ESP32 Mini and ESP32 Max.\n\nBluetooth is the same as in 1.32. No new pairing needed. Passwords and settings are kept.",
+ "apk": "KeyScanner-v1.33.apk",
+ "sha256": "c8404c3c78731f605773499438d67317bdec0431702fbff82df55f9a0bd1907a"
+}
