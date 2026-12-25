@@ -1,7 +1,7 @@
 {
- "versionCode": 4,
- "version": "0.3.1",
- "notes": "Versiune de probă pentru butonul de actualizare. Nimic altceva nou.",
- "apk": "HybridOBDScanner-v0.3.1.apk",
- "sha256": "357cba87b915684ca36136df1acfb6f806d2715326195429ec2325d3117c5880"
+ "versionCode": 5,
+ "version": "0.3.2",
+ "notes": "Nu se mai închide când alegi adaptorul. Dacă se pierde legătura, apare un mesaj și rezultatele rămân pe ecran. Start merge abia după conectare.",
+ "apk": "HybridOBDScanner-v0.3.2.apk",
+ "sha256": "c01de6f5770fb9d2c2a477ec14a2e561f4ac3fef0896bbcd168c115cca8ec10d"
 }
