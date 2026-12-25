@@ -1,7 +1,7 @@
 {
- "versionCode": 4,
- "version": "0.3.1",
- "notes": "Planul de întreținere și rechemările se citesc corect. Jurnal în ordine și erori mai clare. La Bigster, doar nivelul de benzină.",
- "apk": "SpringMeu-v0.3.1.apk",
- "sha256": "4210bdcd7832a72d0086fbe0de6d81057250bd08a4694cb0fb32827859b14ca5"
+ "versionCode": 5,
+ "version": "0.4",
+ "notes": "Now called Remote Car, all in English. Garage with both cars, one-tap climate, Wake car (trial), maintenance with reminders. Technical tools moved to Diagnostics.",
+ "apk": "RemoteCar-v0.4.apk",
+ "sha256": "618a3daa888afdc781c4f3c1aadfa40d10b703b4fcfa34cc7dacae7f4dfcfb31"
 }
