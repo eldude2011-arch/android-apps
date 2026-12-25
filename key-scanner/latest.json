@@ -1,7 +1,7 @@
 {
- "versionCode": 35,
- "version": "1.33",
- "notes": "Updates now come from a new place. “Update the dongle” now has firmware 1.8, for both ESP32 Mini and ESP32 Max.\n\nBluetooth is the same as in 1.32. No new pairing needed. Passwords and settings are kept.",
- "apk": "KeyScanner-v1.33.apk",
- "sha256": "c8404c3c78731f605773499438d67317bdec0431702fbff82df55f9a0bd1907a"
+ "versionCode": 36,
+ "version": "1.34",
+ "notes": "• The log is easier to send: copy only what's new, copy it in parts, or save / share it as .txt.\n• Scroll Lock is no longer pressed while you move the pointer. “Check that the computer answers” in Connection settings turns it off completely.\n• Reconnecting to the same computer waits for the old connection to close.\n• Quicker message when the computer stops answering right after connecting.\n\nNo new pairing needed. Passwords and settings are kept.",
+ "apk": "KeyScanner-v1.34.apk",
+ "sha256": "b7128ecc242706fe636bca2f0fa7d7bd1276f72f4eb661ed5910873b84af9e30"
 }
