@@ -1,7 +1,7 @@
 {
- "versionCode": 2,
- "version": "0.2",
- "notes": "Test pentru climatizare și încărcare, cu confirmare de la mașină. Istoric propriu al încărcărilor. Texte și bara de sus reparate.",
- "apk": "SpringMeu-v0.2.apk",
- "sha256": "b247bd4c13fdc89e85eac3c4b19838fbc0c8cad634dd8a39cc01d673f230341e"
+ "versionCode": 3,
+ "version": "0.3",
+ "notes": "Jurnal tehnic ca fișier. Oprirea încărcării la un procent și climatizare programată, de probă. Verificare mai deasă și durata climatizării. Ecran potrivit pentru Bigster. Iconiță nouă.",
+ "apk": "SpringMeu-v0.3.apk",
+ "sha256": "7818c0f9d07ca9870756a521aecd5cf17672f8fa42777fc94c2419d11a9e8d0f"
 }
