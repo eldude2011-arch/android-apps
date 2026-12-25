@@ -1,7 +1,7 @@
 {
- "versionCode": 5,
- "version": "0.4",
- "notes": "Now called Remote Car, all in English. Garage with both cars, one-tap climate, Wake car (trial), maintenance with reminders. Technical tools moved to Diagnostics.",
- "apk": "RemoteCar-v0.4.apk",
- "sha256": "618a3daa888afdc781c4f3c1aadfa40d10b703b4fcfa34cc7dacae7f4dfcfb31"
+ "versionCode": 6,
+ "version": "0.4.1",
+ "notes": "Locate car asks for a new position (replaces Wake car). Watching a command pauses while the app is in the background. Shorter fluids list, correct climate minutes.",
+ "apk": "RemoteCar-v0.4.1.apk",
+ "sha256": "51308306779b636454e7904d0a0b7344b35eace0a5d2c52ca9234f2170d84d66"
 }
