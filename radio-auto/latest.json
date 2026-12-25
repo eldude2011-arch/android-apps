@@ -1,0 +1,7 @@
+{
+ "versionCode": 5,
+ "version": "1.4",
+ "notes": "In-app updates; the station list now comes from android-apps.",
+ "apk": "RadioAuto-v1.4.apk",
+ "sha256": "0e9f21f1bed47e3d81f718edf80aef02691fb1a0a50edc0d511911ec195e3e19"
+}
