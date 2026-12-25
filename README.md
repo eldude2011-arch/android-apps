@@ -4,7 +4,7 @@ APK-urile aplicațiilor mele Android. Fiecare aplicație are folderul ei, cu ult
 
 | Aplicație | Descarcă |
 | --- | --- |
-| Hybrid OBD Scanner 0.3.2 | [HybridOBDScanner-v0.3.2.apk](https://github.com/eldude2011-arch/android-apps/raw/main/hybrid-obd-scanner/HybridOBDScanner-v0.3.2.apk) |
+| Hybrid OBD Scanner 0.3.3 | [HybridOBDScanner-v0.3.3.apk](https://github.com/eldude2011-arch/android-apps/raw/main/hybrid-obd-scanner/HybridOBDScanner-v0.3.3.apk) |
 | Radio Auto 1.4.1 | [RadioAuto-v1.4.1.apk](https://github.com/eldude2011-arch/android-apps/raw/main/radio-auto/RadioAuto-v1.4.1.apk) |
 | Karaoke Mic 1.2.1 | [KaraokeMic-v1.2.1.apk](https://github.com/eldude2011-arch/android-apps/raw/main/karaoke-mic/KaraokeMic-v1.2.1.apk) |
 | Remote Screen 0.5.4 | [Remote-Screen-0.5.4.apk](https://github.com/eldude2011-arch/android-apps/raw/main/remote-screen/Remote-Screen-0.5.4.apk) |

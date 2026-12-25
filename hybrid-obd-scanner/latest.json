@@ -1,7 +1,7 @@
 {
- "versionCode": 5,
- "version": "0.3.2",
- "notes": "Nu se mai închide când alegi adaptorul. Dacă se pierde legătura, apare un mesaj și rezultatele rămân pe ecran. Start merge abia după conectare.",
- "apk": "HybridOBDScanner-v0.3.2.apk",
- "sha256": "c01de6f5770fb9d2c2a477ec14a2e561f4ac3fef0896bbcd168c115cca8ec10d"
+ "versionCode": 6,
+ "version": "0.3.3",
+ "notes": "Scanare rapidă la alegere, cu verificare automată. Scanarea se salvează și se poate continua. Arată intervalul, progresul și motivul refuzului. Texte lizibile.",
+ "apk": "HybridOBDScanner-v0.3.3.apk",
+ "sha256": "f99b41804f10da51148cd6d58761e1bd52f02d9fb5db1862a575786d2e5f6fbc"
 }
