@@ -1,7 +1,7 @@
 {
- "versionCode": 3,
- "version": "0.3.0",
- "notes": "Buton de actualizare în aplicație.",
- "apk": "HybridOBDScanner-v0.3.0.apk",
- "sha256": "95c7ff3400c299accb0da25c795d5f0eb6ac8b490dd80b0cf2f5625c5a696af8"
+ "versionCode": 4,
+ "version": "0.3.1",
+ "notes": "Versiune de probă pentru butonul de actualizare. Nimic altceva nou.",
+ "apk": "HybridOBDScanner-v0.3.1.apk",
+ "sha256": "357cba87b915684ca36136df1acfb6f806d2715326195429ec2325d3117c5880"
 }

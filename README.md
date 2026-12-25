@@ -4,4 +4,4 @@ APK-urile aplicațiilor mele Android. Fiecare aplicație are folderul ei, cu ult
 
 | Aplicație | Descarcă |
 | --- | --- |
-| Hybrid OBD Scanner 0.3.0 | [HybridOBDScanner-v0.3.0.apk](https://github.com/eldude2011-arch/android-apps/raw/main/hybrid-obd-scanner/HybridOBDScanner-v0.3.0.apk) |
+| Hybrid OBD Scanner 0.3.1 | [HybridOBDScanner-v0.3.1.apk](https://github.com/eldude2011-arch/android-apps/raw/main/hybrid-obd-scanner/HybridOBDScanner-v0.3.1.apk) |
