@@ -1,7 +1,7 @@
 {
- "versionCode": 1,
- "version": "0.1",
- "notes": "Prima versiune: conectare, starea mașinii și lista cu ce răspunde serverul. Doar citire.",
- "apk": "SpringMeu-v0.1.apk",
- "sha256": "ea99c1b6374769494bc161bda4a97d376db8fc2212a51084ac422c493197fda6"
+ "versionCode": 2,
+ "version": "0.2",
+ "notes": "Test pentru climatizare și încărcare, cu confirmare de la mașină. Istoric propriu al încărcărilor. Texte și bara de sus reparate.",
+ "apk": "SpringMeu-v0.2.apk",
+ "sha256": "b247bd4c13fdc89e85eac3c4b19838fbc0c8cad634dd8a39cc01d673f230341e"
 }
