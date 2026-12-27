@@ -1,7 +1,7 @@
 {
- "versionCode": 11,
- "version": "0.6.0",
- "notes": "Controlezi și PC-uri cu Windows (cu programul Remote Screen PC).",
- "apk": "Remote-Screen-0.6.0.apk",
- "sha256": "cce03b2c4359fc59657fff0053894a87dd0ee39153eae02e72052499020a0a97"
+ "versionCode": 12,
+ "version": "0.6.1",
+ "notes": "Alegi ecranul la PC-urile cu două ecrane.",
+ "apk": "Remote-Screen-0.6.1.apk",
+ "sha256": "2da19202ed5363e354f3580a3ddf2819209fcd5d4ef7aca99bb3f47ff078119f"
 }

@@ -7,7 +7,7 @@ APK-urile aplicațiilor mele Android. Fiecare aplicație are folderul ei, cu ult
 | Hybrid OBD Scanner 0.3.3 | [HybridOBDScanner-v0.3.3.apk](https://github.com/eldude2011-arch/android-apps/raw/main/hybrid-obd-scanner/HybridOBDScanner-v0.3.3.apk) |
 | Radio Auto 1.4.1 | [RadioAuto-v1.4.1.apk](https://github.com/eldude2011-arch/android-apps/raw/main/radio-auto/RadioAuto-v1.4.1.apk) |
 | Karaoke Mic 1.2.1 | [KaraokeMic-v1.2.1.apk](https://github.com/eldude2011-arch/android-apps/raw/main/karaoke-mic/KaraokeMic-v1.2.1.apk) |
-| Remote Screen 0.6.0 | [Remote-Screen-0.6.0.apk](https://github.com/eldude2011-arch/android-apps/raw/main/remote-screen/Remote-Screen-0.6.0.apk) |
+| Remote Screen 0.6.1 | [Remote-Screen-0.6.1.apk](https://github.com/eldude2011-arch/android-apps/raw/main/remote-screen/Remote-Screen-0.6.1.apk) |
 | Media Spate 1.1.1 | [Media-Spate-1.1.1.apk](https://github.com/eldude2011-arch/android-apps/raw/main/media-auto/Media-Spate-1.1.1.apk) |
 | Video Auto 1.2.1 | [Video-Auto-1.2.1.apk](https://github.com/eldude2011-arch/android-apps/raw/main/video-auto/Video-Auto-1.2.1.apk) |
 | APK Extractor 1.1.1 | [ApkExtractor-v1.1.1.apk](https://github.com/eldude2011-arch/android-apps/raw/main/apk-extractor/ApkExtractor-v1.1.1.apk) |
