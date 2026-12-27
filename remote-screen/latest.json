@@ -1,7 +1,7 @@
 {
- "versionCode": 10,
- "version": "0.5.4",
- "notes": "Versiune de probă pentru butonul de actualizare.",
- "apk": "Remote-Screen-0.5.4.apk",
- "sha256": "760de0a9d9d8027905ec84a728f0771636e14114613af1e0dc35e97955f100d2"
+ "versionCode": 11,
+ "version": "0.6.0",
+ "notes": "Controlezi și PC-uri cu Windows (cu programul Remote Screen PC).",
+ "apk": "Remote-Screen-0.6.0.apk",
+ "sha256": "cce03b2c4359fc59657fff0053894a87dd0ee39153eae02e72052499020a0a97"
 }
