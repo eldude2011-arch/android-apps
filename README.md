@@ -15,3 +15,4 @@ APK-urile aplicațiilor mele Android. Fiecare aplicație are folderul ei, cu ult
 | Key Scanner 1.34 | [KeyScanner-v1.34.apk](https://github.com/eldude2011-arch/android-apps/raw/main/key-scanner/KeyScanner-v1.34.apk) |
 | Remote Car 0.4.1 | [RemoteCar-v0.4.1.apk](https://github.com/eldude2011-arch/android-apps/raw/main/dacia-spring/RemoteCar-v0.4.1.apk) |
 | Screen Auto 0.1 | [Screen-Auto-0.1.apk](https://github.com/eldude2011-arch/android-apps/raw/main/screen-auto/Screen-Auto-0.1.apk) |
+| Sponsor Skip 0.1 | [Sponsor-Skip-0.1.apk](https://github.com/eldude2011-arch/android-apps/raw/main/sponsor-skip/Sponsor-Skip-0.1.apk) |
