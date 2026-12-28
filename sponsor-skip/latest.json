@@ -1,7 +1,7 @@
 {
- "versionCode": 1,
- "version": "0.1",
- "notes": "Prima probă: sare singură peste sponsor în aplicația YouTube, cu marcajele SponsorBlock, listă de clipuri și jurnal.",
- "apk": "Sponsor-Skip-0.1.apk",
- "sha256": "c31068a434a7de407a57e08ab0766271b956255a0c64f57520dfe75bdd51db39"
+ "versionCode": 2,
+ "version": "0.2",
+ "notes": "Bară peste YouTube cu numărătoare și butonul „Nu sări”, mesaj scurt la început, fiecare cu comutatorul lui; linia cu sponsorii în listă.",
+ "apk": "Sponsor-Skip-0.2.apk",
+ "sha256": "3eddc22d679386771908462b000ae494d6cda8bd6d60ec6b7069e7082d5e959b"
 }
