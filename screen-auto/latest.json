@@ -1,7 +1,7 @@
 {
- "versionCode": 1,
- "version": "0.1",
- "notes": "Prima probă: ecranul telefonului pe ecranul mașinii, doar parcat, cu atingeri, YouTube, Înapoi, Acasă și jurnal.",
- "apk": "Screen-Auto-0.1.apk",
- "sha256": "e6bd74a4406d0ed6e7c7f4c7fb79368a82c0ca21aa464ec039db50ab9a858c92"
+ "versionCode": 2,
+ "version": "0.2",
+ "notes": "Smaller button bar that moves out of the way and can be hidden, Rotate, Fill, start in landscape, English texts.",
+ "apk": "Screen-Auto-0.2.apk",
+ "sha256": "9f12e7e899a316cdaa33ab9b03caed8a44310f2b8eab4a22a293e90b24bdc463"
 }
