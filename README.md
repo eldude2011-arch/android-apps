@@ -16,3 +16,4 @@ APK-urile aplicațiilor mele Android. Fiecare aplicație are folderul ei, cu ult
 | Remote Car 0.4.1 | [RemoteCar-v0.4.1.apk](https://github.com/eldude2011-arch/android-apps/raw/main/dacia-spring/RemoteCar-v0.4.1.apk) |
 | Screen Auto 0.2 | [Screen-Auto-0.2.apk](https://github.com/eldude2011-arch/android-apps/raw/main/screen-auto/Screen-Auto-0.2.apk) |
 | Sponsor Skip 0.2 | [Sponsor-Skip-0.2.apk](https://github.com/eldude2011-arch/android-apps/raw/main/sponsor-skip/Sponsor-Skip-0.2.apk) |
+| Cast Player 0.2 | [Cast-Player-0.2.apk](https://github.com/eldude2011-arch/android-apps/raw/main/cast-player/Cast-Player-0.2.apk) |

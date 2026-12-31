@@ -1,0 +1,7 @@
+{
+ "versionCode": 2,
+ "version": "0.2",
+ "notes": "Caută titrări online (Subs.ro, OpenSubtitles) cu selector de limbă, mai multe titrări la același film, arhive RAR, sincronizare corectată și potrivire pentru titrările care se decalează pe parcurs.",
+ "apk": "Cast-Player-0.2.apk",
+ "sha256": "f696c658dcc8cbafdfa0f7e53be2822112645c9a45e9b59454e58ee781d406ea"
+}
