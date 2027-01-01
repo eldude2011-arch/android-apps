@@ -1,7 +1,7 @@
 {
- "versionCode": 1600,
- "version": "0.16",
- "notes": "Fly your flagship yourself: pick it, press Pilot, press Release to give it back. On the phone, Back goes one step at a time.",
- "apk": "https://github.com/eldude2011-arch/android-apps/releases/download/star-frontier-v0.16/StarFrontier-v0.16.apk",
- "sha256": "a0ae4d80a01a5b6f1daab7d710cb14c824fc9b3e5310d0a5e4da81034058f5ce"
+ "versionCode": 1700,
+ "version": "0.17",
+ "notes": "On tablets the same full-screen layout as on phones, sized for the tablet (the old one is in Options, Screen layout: Classic). New option Joystick: Left or Right, which swaps it with the fire buttons.",
+ "apk": "https://github.com/eldude2011-arch/android-apps/releases/download/star-frontier-v0.17/StarFrontier-v0.17.apk",
+ "sha256": "892676bb9f5977bef5237f6a99169c695385f0aa8bc94b43580cdbc5abbf0fe3"
 }
