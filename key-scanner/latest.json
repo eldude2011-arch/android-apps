@@ -1,7 +1,7 @@
 {
- "versionCode": 36,
- "version": "1.34",
- "notes": "• The log is easier to send: copy only what's new, copy it in parts, or save / share it as .txt.\n• Scroll Lock is no longer pressed while you move the pointer. “Check that the computer answers” in Connection settings turns it off completely.\n• Reconnecting to the same computer waits for the old connection to close.\n• Quicker message when the computer stops answering right after connecting.\n\nNo new pairing needed. Passwords and settings are kept.",
- "apk": "KeyScanner-v1.34.apk",
- "sha256": "b7128ecc242706fe636bca2f0fa7d7bd1276f72f4eb661ed5910873b84af9e30"
+ "versionCode": 39,
+ "version": "1.37",
+ "notes": "• New: Typing help (gear in the keyboard's top bar). The keyboard adjusts to where your fingers really land and, at the edge between two keys, picks the letter that fits the word.\n• It starts from the typing test you did in 1.35. “Learning test” makes it more exact; “Keep learning as I type” is off until you turn it on.\n• For passwords and in Touchpad it never guesses letters, it only adjusts to your touch.\n• Typing test now also shows how much each kind of help fixes.\n• Air mouse is included: move the pointer by moving the phone, from the Touchpad screen.\n\nNo new pairing needed. Passwords and settings are kept.",
+ "apk": "KeyScanner-v1.37.apk",
+ "sha256": "85f0e10fe71bae92f2382e55367acb111d66b6bedb2e865fd07c1aaa3dc2fcee"
 }

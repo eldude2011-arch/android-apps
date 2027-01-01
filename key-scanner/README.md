@@ -2,7 +2,7 @@
 
 APK downloads only. The app checks `latest.json` here and shows **Update available** when there is a newer version.
 
-**[Download the latest version (1.34)](https://github.com/eldude2011-arch/android-apps/raw/main/key-scanner/KeyScanner-v1.34.apk)**
+**[Download the latest version (1.37)](https://github.com/eldude2011-arch/android-apps/raw/main/key-scanner/KeyScanner-v1.37.apk)**
 
 Install it over the old version: passwords and settings are kept.
 
