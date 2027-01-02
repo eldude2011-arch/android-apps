@@ -1,5 +1,5 @@
 {
- "rev": 1798197453,
+ "rev": 1798879995,
  "programs": [
   {
    "name": "Key Scanner",
@@ -90,6 +90,40 @@
        "offset": 65536,
        "file": "app-036b0befcf.bin",
        "sha256": "036b0befcf6ab4da0e2e346809d80042888eb599acb6d7a4c95138d77caa68df"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Telecomanda IR",
+   "version": "0.1",
+   "about": "Învață codurile telecomenzilor și le trimite prin LED-ul IR, la cererea aplicației Telecomanda IR, prin Wi-Fi.",
+   "after": "Când LED-ul plăcii clipește albastru, deschide aplicația Telecomanda IR și leagă-te direct la placă.",
+   "variants": [
+    {
+     "board": "ESP32 Max",
+     "minFlashMB": 8,
+     "files": [
+      {
+       "offset": 0,
+       "file": "bootloader-ed864c3b34.bin",
+       "sha256": "ed864c3b34243d2eb6a04063cb6d7174601af92faa1f189faab2b55f9fcd7d3c"
+      },
+      {
+       "offset": 32768,
+       "file": "partitions-148b959cbf.bin",
+       "sha256": "148b959cbff1c38aa8e1d5c0ba9d612c54997b945e56a63f41223eef650653a1"
+      },
+      {
+       "offset": 57344,
+       "file": "boot_app0-f94c5d786a.bin",
+       "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+      },
+      {
+       "offset": 65536,
+       "file": "app-2eec1060ef.bin",
+       "sha256": "2eec1060ef8272aab963a440c3b09788b99dcb812f3af4d93a5a32db3c3a3aa1"
       }
      ]
     }
