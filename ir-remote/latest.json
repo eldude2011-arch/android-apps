@@ -1,0 +1,7 @@
+{
+ "versionCode": 1,
+ "version": "0.1",
+ "notes": "Prima versiune: învață butoanele telecomenzilor și le trimite prin placa ESP32.",
+ "apk": "Telecomanda-IR-0.1.apk",
+ "sha256": "e17fe031c4a4a9c0f0e8703e75136e0e34a950a3bca80c465787efd20a231480"
+}

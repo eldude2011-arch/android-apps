@@ -18,3 +18,4 @@ APK-urile aplicațiilor mele Android. Fiecare aplicație are folderul ei, cu ult
 | Sponsor Skip 0.2 | [Sponsor-Skip-0.2.apk](https://github.com/eldude2011-arch/android-apps/raw/main/sponsor-skip/Sponsor-Skip-0.2.apk) |
 | Cast Player 0.2 | [Cast-Player-0.2.apk](https://github.com/eldude2011-arch/android-apps/raw/main/cast-player/Cast-Player-0.2.apk) |
 | Star Frontier 0.19 | [StarFrontier-v0.19.apk](https://github.com/eldude2011-arch/android-apps/releases/download/star-frontier-v0.19/StarFrontier-v0.19.apk) |
+| Telecomanda IR 0.1 | [Telecomanda-IR-0.1.apk](https://github.com/eldude2011-arch/android-apps/raw/main/ir-remote/Telecomanda-IR-0.1.apk) |
