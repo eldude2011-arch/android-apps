@@ -17,4 +17,4 @@ APK-urile aplicațiilor mele Android. Fiecare aplicație are folderul ei, cu ult
 | Screen Auto 0.2 | [Screen-Auto-0.2.apk](https://github.com/eldude2011-arch/android-apps/raw/main/screen-auto/Screen-Auto-0.2.apk) |
 | Sponsor Skip 0.2 | [Sponsor-Skip-0.2.apk](https://github.com/eldude2011-arch/android-apps/raw/main/sponsor-skip/Sponsor-Skip-0.2.apk) |
 | Cast Player 0.2 | [Cast-Player-0.2.apk](https://github.com/eldude2011-arch/android-apps/raw/main/cast-player/Cast-Player-0.2.apk) |
-| Star Frontier 0.17 | [StarFrontier-v0.17.apk](https://github.com/eldude2011-arch/android-apps/releases/download/star-frontier-v0.17/StarFrontier-v0.17.apk) |
+| Star Frontier 0.19 | [StarFrontier-v0.19.apk](https://github.com/eldude2011-arch/android-apps/releases/download/star-frontier-v0.19/StarFrontier-v0.19.apk) |

@@ -1,7 +1,7 @@
 {
- "versionCode": 1700,
- "version": "0.17",
- "notes": "On tablets the same full-screen layout as on phones, sized for the tablet (the old one is in Options, Screen layout: Classic). New option Joystick: Left or Right, which swaps it with the fire buttons.",
- "apk": "https://github.com/eldude2011-arch/android-apps/releases/download/star-frontier-v0.17/StarFrontier-v0.17.apk",
- "sha256": "892676bb9f5977bef5237f6a99169c695385f0aa8bc94b43580cdbc5abbf0fe3"
+ "versionCode": 1900,
+ "version": "0.19",
+ "notes": "New sounds and music that follow the game, louder where you look. Enemies from Normal up have Pirates: they board weak ships and hunt lone freighters, and you get an alarm. Boarding takes 3 seconds or more. The save name stays above the keyboard. Also everything in 0.18: repairs cost credits, two hangar levels, three Defence levels, ships that beat each other, and a lost flagship you order yourself.",
+ "apk": "https://github.com/eldude2011-arch/android-apps/releases/download/star-frontier-v0.19/StarFrontier-v0.19.apk",
+ "sha256": "fd7d5df9b096ed17ccaf9fdcce7d057bdc459434b39ace8cda73781e1603ea3e"
 }
